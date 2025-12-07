@@ -1,11 +1,12 @@
 import Image from 'next/image';
+import ScrollingText from '../components/ScrollingText';
 
 export default function Home() {
   return (
     <div className="container">
-      <marquee className="marquee-text" behavior="alternate" scrollamount="10">
+      <ScrollingText speed="normal">
         WELCOME TO SUJEETH KORAM'S OFFICIAL WEBSITE! (NOT A SCAM!)
-      </marquee>
+      </ScrollingText>
 
       <h1 className="text-5xl font-extrabold text-center my-10 p-5 bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 text-white border-8 border-double border-yellow-400 shadow-2xl transform rotate-3 scale-105">
         HELLO WORLD! I AM SUJEETH KORAM!
